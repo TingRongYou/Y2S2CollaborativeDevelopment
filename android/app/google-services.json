@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "424104489394",
+    "project_id": "finguard-7181",
+    "storage_bucket": "finguard-7181.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:424104489394:android:379dcabd394b037ee7f4ab",
+        "android_client_info": {
+          "package_name": "com.example.finguard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjCaFmQfoU-tKGC4VoA2g1QIZ988vkaQg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
