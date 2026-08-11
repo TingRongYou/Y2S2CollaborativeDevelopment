@@ -88,7 +88,7 @@ Install the following tools before running the project:
 ### Installation
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/TingRongYou/y2s2-collaborative-development.git
 cd finguard
 flutter pub get
 ```
